@@ -24,5 +24,5 @@ Love Handbook is not directed at children under 13, and we don't knowingly colle
 ## Changes
 If this policy ever changes, we'll update this page and the date above.
 
-## Contact
-Questions? Email us at YOUR_EMAIL
+Contact
+Questions? Email us at weatheringsounds@gmail.com
